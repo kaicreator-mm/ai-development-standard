@@ -289,6 +289,19 @@ Result: a source-pinned Scaffold checkpoint and its explicit accepted/not-accept
 
 **Risk-bounded decision:** Before adding an *optional* architecture demo, extra planning DAG, reviewer/Host rerun or exploratory Task, distinguish binding core/conditional obligations from genuinely non-core scope. Evaluate a **falsifiable new decision benefit** against reusing already current evidence, entire implementation/Review/Host/delay/maintenance cost, rare severe/irreversible tails, and the permitted authority disposition. `DO_MINIMAL`, `REUSE_EXISTING`, `BATCH`, `TIMEBOX_RESEARCH`, `DEFER_WITH_TRIGGER` and `EXCLUDE_WITH_REASON` are **prose advice**, not machine states or a new Gate. A compact explanation is sufficient. Never waive frozen Product/L2 requirements, actual protected human authority/consent, security, Claim, required Review/Validation or Release on cost grounds; material post-Freeze exclusions require a lawful owning-authority amendment.
 
+#### 知识图谱类项目的 Delivery-First 执行剖面（Knowledge Graph）
+
+**以交付成果为中心，而不是以审核流程为中心。** 知识图谱、专业知识库及类似结构化知识交付项目 MUST 以冻结范围内真实可消费的知识成果为目标，而不是以 Issue 数、审核次数、收据数或测试数量衡量价值。该剖面细化 Stage 2.6、Stage 4.4 和现有 Assurance Plan / Validation 规则，不创建新的 Gate、状态、角色、Schema 或统一审核次数上限。
+
+- **交付优先与范围适度**：按用户核心用途确定领域覆盖、知识深度、关键实体/关系/条件、来源与使用权、可读规范数据及消费方式。优先完成基础和常用知识及真实消费闭环；边际案例、推测性异常、非必要运行引擎、额外学科和非本版实证实验不得仅为充实验证矩阵而扩大。低概率但重大、不可逆或安全/合规风险仍按既有 floor 处理。冻结范围的实质删减必须经合法 owning authority 裁决，延期不等于 PASS。
+- **批量实施与集中审核**：在一个具有独立交付意义的知识域批次、跨域组合或版本里程碑内，SHOULD 连续完成整理、实现、自检、修复和适用验证，再一次提交累计独立审核（若适用 Review Policy 要求或有实质收益）。不得为每个小增量、收据、清单、采用动作或重复回归自动创建独立审核。一次累计审核是默认组织方式，不豁免任何确有独立意义的 required Review，也不限制实质缺陷复审。
+- **自动化优先**：Schema/类型、主键/引用/关系完整性、确定性导入与消费、文件哈希、Exact-SHA/版本/收据匹配、范围过滤、可重复构建及已封存 Oracle 的确定性比较 SHOULD 由适用自动化检查覆盖；有效且当前的同范围证据 MUST 复用，不得仅为取得另一轮 Reviewer PASS 而重验。独立专业判断聚焦语义正确性、实质知识缺口、来源权威/许可、组合适用条件及真实消费能力；当独立预期或环境确为强制义务时，机器自检不得代替。
+- **阶段职责不重叠**：内容冻结只裁决知识范围、专业正确性、关键知识关联与适用/来源边界；Schema/接口冻结裁决数据契约，交付构建验证实际包和导入，最终产品验收验证用户核心消费路径，发布检查裁决实际分发权限与版本。项目可按既有 authority 合并相容工作和审核批次，不应将后续阶段的全部验收提前复制到内容冻结。不得提前宣称后续 Gate PASS。
+- **缺陷导向的复验与停止规则**：一次集中列出实质缺陷及精确范围，批量修复并运行受影响自动化检查。对于已经适用合法 Review Policy 的确定性非实质修正，不另设专项人工审核；若原 Gate 要求当前独立 Review，则按现有 Exact-SHA/证据保持 successor 规则完成必要 delta admission，不迁移旧 PASS。只有新的实质专业错误、影响组合/公开契约的修改、真实权利/安全问题或失效的必需证据才扩大复审。当前合法前置条件满足后 MUST 推进下一真实交付阶段；反复出现“候选可读/限定通过但原问题未缩小”时，Controller MUST 优先收敛到原始交付缺口和 owning authority 的明确裁决，不再通过新增演示、泛化清单或审核 Issue 制造进度。
+- **证据与资格分离**：已通过的参考知识、有限验证、外部历史审计指针，不自动成为活动推理前提、生产级能力或公开分发授权。区分必需运行依赖与历史证据引用；只闭合实际交付路径需要的依赖，保留未满足义务及 UNKNOWN/HOLD。使用现有 Gate 状态、风险 floor、角色独立性、实际环境证据、授权、来源许可、保护性人类决策及发布要求，禁止虚假 PASS 或以交付速度覆盖这些义务。
+
+适用示例：单人开发的学习/音乐知识图谱交付，已接受的领域内容批次不再逐条专业重审；知识包构建、SQLite 内存导入/读取、引用和收据验证走自动化，集中裁决实质知识与组合边界，最终按风险安排一次累计产品审核。若某新语义、受保护数据或真实外部行为改变，则保留其必要独立验证。正式任务数与实际交付价值应分别报告。
+
 #### Stage 2 Checkpoint
 
 L2、被 L2 采用的 Research Demo Evidence、Task DAG、L3 在成为 implementation dependency 时 MUST 形成 remote checkpoint。
